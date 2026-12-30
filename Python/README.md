@@ -5,8 +5,8 @@ This section is designed to help you master the fundamentals of Python. Whether 
 ## 📚 What You'll Learn
 - **Introduction and Variables**: Understand what Python is and learn about variables.
 - **User Input**: Learn how to work with user input and data types.
-- **Conditionals and Loopss**: Explore conditionals and looping.
-- **Functionss**: Discover built-in functions and how to create your own.
+- **Conditionals and Loops**: Explore conditionals and looping.
+- **Functions**: Discover built-in functions and how to create your own.
 - **Lists, Tuples, and Dictionaries**: Learn how to work with lists, tuples, and dictionaries.
 - **File Handling**: Learn how to open and work with files and deal with errors.
 - **Modules and Packages**: Explore importing, creating, and managing modules and packages.

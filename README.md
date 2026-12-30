@@ -2,7 +2,7 @@
 
 ![Stars](https://img.shields.io/github/stars/djleamen/Codes-it-Simple?style=social)
 
-**Your beginner-friendly guide to mastering Shell Scripting, SQL, and beyond!**  
+**Your beginner-friendly guide to mastering Shell Scripting, SQL, Python, and beyond!**  
 
 Welcome to **DJ Codes it Simple**, a resource designed to break down coding concepts into simple, digestible lessons. Whether you're just starting your coding journey or brushing up on the basics, this repository offers essential concepts, hands-on examples, and best practices to help you succeed.
 
@@ -10,8 +10,9 @@ Welcome to **DJ Codes it Simple**, a resource designed to break down coding conc
 
 ## 🚀 What You'll Learn
 This repository focuses on making complex topics simple and accessible. Here's what you can expect to find:
-- **Shell Scripting:** Learn to automate tasks and enhance productivity with easy-to-follow scripts.
-- **SQL:** Master database queries and data manipulation techniques with practical examples.
+- **[Shell Scripting](Shell-Scripting/README.md):** Learn to automate tasks and enhance productivity with easy-to-follow scripts.
+- **[SQL](SQL/README.md):** Master database queries and data manipulation techniques with practical examples.
+- **[Python](Python/README.md):** Go from variables and loops to functions, files, and modules.
 - **More coming soon!** 
 
 ---
@@ -27,10 +28,10 @@ This repository focuses on making complex topics simple and accessible. Here's w
 ## 🛠️ How to Use
 1. **Clone the Repository**
     ``` bash
-    git clone https://github.com/your-username/DJ-Codes-it-Simple.git
+    git clone https://github.com/djleamen/codes-it-simple.git
     ```
 2. **Explore Topics**
-Navigate through the folders to find lessons, examples, and cheat sheets for your area of interest.
+Navigate through the folders to find lessons, extra resources, and exercises (in `Practice-Code`) for your area of interest.
 3. **Run Examples**
 Follow the instructions in each section to execute scripts and queries in your environment.
 4. **Learn and Share**
